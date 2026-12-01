@@ -1,0 +1,14 @@
+{
+  "name": "postyard",
+  "version": "1.0.0",
+  "description": "Email on your own domains for people and AI agents. Read, search and draft replies in your Postyard mailboxes, and send when the connection is allowed to.",
+  "mcpServers": {
+    "postyard": {
+      "httpUrl": "https://api.postyard.dev/mcp",
+      "oauth": {
+        "enabled": true,
+        "scopes": ["profile", "email", "user:org:read"]
+      }
+    }
+  }
+}

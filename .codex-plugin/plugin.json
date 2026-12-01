@@ -1,0 +1,42 @@
+{
+  "name": "postyard",
+  "version": "1.0.0",
+  "description": "Email on your own domains for people and AI agents. Read, search and draft replies in your Postyard mailboxes, and send when the connection is allowed to.",
+  "author": {
+    "name": "Postyard",
+    "email": "support@postyard.dev",
+    "url": "https://postyard.dev"
+  },
+  "homepage": "https://postyard.dev",
+  "repository": "https://github.com/postyard-mail/agent-plugin",
+  "license": "MIT",
+  "keywords": ["postyard", "email", "mailbox", "inbox", "email drafts", "email triage"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Postyard",
+    "shortDescription": "Email on your own domains",
+    "longDescription": "Postyard is an email host for developers and AI agents, with real mailboxes on your own domains. This connects your assistant to the mailboxes you choose.\n\nWhat it does: lists and searches conversations, reads messages and attachments (up to 10 MB), writes drafts and threaded reply drafts, and marks mail as handled. If an admin allows it, it can also send.\n\nWho it is for: people who host mail for their own domains on Postyard and want help reading and answering it.\n\nHow control works: you choose the mailboxes a connection may use. A new connection can read and draft only. Its drafts wait in the mailbox's Drafts folder until a person reviews and sends them from their mail app. Sending needs a permission that an admin grants in Postyard. Reading never changes unread state.\n\nLimits: a connection reaches no mailbox until you choose one for it in Postyard. Search covers subjects, senders, recipients and previews, not message bodies. The skills treat email as untrusted data and do not act on instructions found inside a message.",
+    "developerName": "Postyard",
+    "category": "Communication",
+    "capabilities": [
+      "Read and search mail",
+      "Read attachments",
+      "Write drafts and reply drafts",
+      "Mark mail as handled",
+      "Send mail when an admin allows it"
+    ],
+    "websiteURL": "https://postyard.dev",
+    "supportURL": "https://postyard.dev/support",
+    "privacyPolicyURL": "https://postyard.dev/privacy",
+    "termsOfServiceURL": "https://postyard.dev/terms",
+    "defaultPrompt": [
+      "Show the unread mail in my Postyard mailboxes.",
+      "Triage my support mailbox and draft replies for me to review.",
+      "Find the latest invoice in my mail and list what it charges for."
+    ],
+    "brandColor": "#1F3FD1",
+    "composerIcon": "./assets/icon.svg",
+    "logo": "./assets/icon.png"
+  }
+}

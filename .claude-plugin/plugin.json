@@ -1,0 +1,20 @@
+{
+  "name": "postyard",
+  "displayName": "Postyard",
+  "version": "1.0.0",
+  "description": "Email on your own domains for people and AI agents. Read, search and draft replies in your Postyard mailboxes, and send when the connection is allowed to.",
+  "author": {
+    "name": "Postyard",
+    "email": "support@postyard.dev",
+    "url": "https://postyard.dev"
+  },
+  "homepage": "https://postyard.dev",
+  "repository": "https://github.com/postyard-mail/agent-plugin",
+  "license": "MIT",
+  "keywords": ["postyard", "email", "mailbox", "inbox", "email drafts", "email triage"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://postyard.dev/docs",
+  "supportUrl": "https://postyard.dev/support",
+  "privacyPolicyUrl": "https://postyard.dev/privacy",
+  "termsOfServiceUrl": "https://postyard.dev/terms"
+}
