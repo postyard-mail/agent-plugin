@@ -1,6 +1,6 @@
 ---
 name: triage-inbox
-description: Triage a Postyard mailbox without sending anything. Lists unread mail, drafts replies for a person to review, marks finished mail as handled and reports what needs a decision. Use when the user asks to triage, process, clear or catch up on a Postyard mailbox, or to draft replies to new mail.
+description: Triage a Postyard mailbox without sending anything. Lists unread mail, drafts replies for a person to review, marks finished mail as handled and reports what needs a decision. Use when the user asks to triage, process, clear or catch up on a Postyard mailbox, or to draft replies to all its new mail. Not for one message, such as drafting one reply or marking one message as handled, where the tools are enough.
 compatibility: Needs the Postyard MCP server at https://api.postyard.dev/mcp and a Postyard account.
 ---
 

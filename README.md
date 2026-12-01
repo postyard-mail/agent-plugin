@@ -20,13 +20,13 @@ Postyard is an email host for developers and AI agents: real mailboxes on your o
 
 > **Status:** 1.0.0. The server, the two skills and the demo mailbox are live. The plugin is in no client's plugin directory yet, so install it from this repository.
 
-**Claude Code**: clone this repository and run `claude --plugin-dir ./agent-plugin`, then `/mcp` to sign in.
+**Claude Code** (2.1.275 or later): run `/plugin install postyard --marketplace postyard-mail/agent-plugin` and install it, then `/mcp` to sign in.
 
 **Claude** (web and desktop): add `https://api.postyard.dev/mcp` as a custom connector and sign in. This gives the tools without the skills.
 
 **Cursor**: clone this repository to `~/.cursor/plugins/local/postyard`, reload the window and sign in to the server under Customize.
 
-**Gemini CLI**: `gemini extensions install https://github.com/postyard-mail/agent-plugin`, then `/mcp auth postyard`.
+**Gemini CLI**: `gemini extensions install https://github.com/postyard-mail/agent-plugin`, then `/mcp auth postyard`. If it stops with `allowUnsafeConfigPaths` (Gemini CLI 0.70 to 0.72), clone this repository and install the folder instead.
 
 **Skills only**: `npx skills add postyard-mail/agent-plugin`. The skills need the server below.
 

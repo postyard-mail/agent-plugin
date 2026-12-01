@@ -1,0 +1,14 @@
+{
+  "name": "postyard",
+  "description": "The Postyard plugin: your Postyard mailboxes, and skills to get started and to triage mail.",
+  "owner": {
+    "name": "Postyard",
+    "email": "support@postyard.dev"
+  },
+  "plugins": [
+    {
+      "name": "postyard",
+      "source": "./"
+    }
+  ]
+}
